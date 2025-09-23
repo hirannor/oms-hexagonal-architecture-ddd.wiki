@@ -1,7 +1,5 @@
 # Project Overview
 
-This wiki documents the **Order Management System (OMS)** project.
-
 The project demonstrates:
 - **Ports & Adapters / Hexagonal Architecture**
 - **Domain-Driven Design (DDD)**
