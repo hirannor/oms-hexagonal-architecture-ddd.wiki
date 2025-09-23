@@ -9,6 +9,3 @@ The project demonstrates:
 - Outbox + RabbitMQ for reliable messaging
 - Example domain: Orders, Baskets, Payments, Products, Customers
 
-![Architecture](../img/architecture.svg)
-
-👉 For details, see [Architecture](Architecture).
