@@ -68,8 +68,10 @@ The goal is to keep the **business logic independent** from frameworks, database
 4️⃣ **Application Service** persists the order through `OrderRepository` (a port).  
 5️⃣ **Outbound Adapter** (JPA) saves order into PostgreSQL.  
 6️⃣ **Outbox Adapter** stores the `OrderCreated` event in the **outbox table** (serialized payload).  
-7️⃣ **Messaging Adapter** (RabbitMQ) periodically **polls the outbox**, reads new events, and publishes them to the message broker.  
-8️⃣ **Notification Adapter** (e.g., email) or other bounded contexts consume the event and act on it.  
+7️⃣ **Messaging Adapter** (RabbitMQ Publisher) periodically **polls the outbox** and publishes new events to the broker.  
+8️⃣ **Messaging Adapter** (RabbitMQ Consumer) receives the event and re-publishes it via the **internal Spring Event Bus**.  
+9️⃣ **Application Listener** subscribes to the event and invokes the corresponding **use case**.  
+
 
 📡 Messaging flow in action:  
 ![Messaging flow](https://raw.githubusercontent.com/hirannor/oms-hexagonal-architecture-ddd/main/img/messaging_flow.svg)
