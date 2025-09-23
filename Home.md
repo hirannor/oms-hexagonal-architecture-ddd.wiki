@@ -1,6 +1,4 @@
 # 📚 OMS Wiki
 
-- **Home**
-  - [Project Overview](Project-Overview)
-- **Architecture**
-  - [Architecture Overview](Architecture-Overview)
+- [Project Overview](Project-Overview)
+- [Architecture Overview](Architecture-Overview)
