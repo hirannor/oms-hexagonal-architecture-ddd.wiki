@@ -5,7 +5,7 @@ The goal is to keep the **business logic independent** from frameworks, database
 
 📐 High-level architecture:
 
-![Architecture](https://raw.githubusercontent.com/hirannor/oms-hexagonal-architecture-ddd/main/img/architecture.svg)
+![Architecture](https://raw.githubusercontent.com/hirannor/oms-hexagonal-architecture-ddd/main/oms-backend/img/architecture.svg)
 
 ---
 
@@ -74,7 +74,7 @@ The goal is to keep the **business logic independent** from frameworks, database
 
 
 📡 Messaging flow in action:  
-![Messaging flow](https://raw.githubusercontent.com/hirannor/oms-hexagonal-architecture-ddd/main/img/messaging_flow.svg)
+![Messaging flow](https://raw.githubusercontent.com/hirannor/oms-hexagonal-architecture-ddd/main/oms-backend/img/messaging_flow.svg)
 
 ---
 
