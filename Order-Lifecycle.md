@@ -21,7 +21,7 @@ The transitions are controlled by domain rules and emitted as domain events.
 
 ## Diagram
 
-![Order flow](https://raw.githubusercontent.com/hirannor/oms-hexagonal-architecture-ddd/main/img/order_status_flow.svg)
+![Order flow](https://raw.githubusercontent.com/hirannor/oms-hexagonal-architecture-ddd/main/oms-backend/img/order_status_flow.svg)
 
 ## Domain Events
 
